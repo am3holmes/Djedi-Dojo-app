@@ -1,0 +1,52 @@
+{
+  "name": "Djedi Dojo: Sacred Practices",
+  "short_name": "Djedi Dojo",
+  "description": "A calming app offering daily rituals and introspective practices for personal grounding and leadership.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#1a1f3d",
+  "background_color": "#1a1f3d",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["health", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "https://d64gsuwffb70l.cloudfront.net/692a65f11c320a7c7a5b9a74_1764738779994_90dd9d83.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "https://d64gsuwffb70l.cloudfront.net/692a65f11c320a7c7a5b9a74_1764738779994_90dd9d83.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "https://d64gsuwffb70l.cloudfront.net/692a65f11c320a7c7a5b9a74_1764738779994_90dd9d83.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Start Ritual",
+      "short_name": "Rituals",
+      "description": "Begin your daily ritual practice",
+      "url": "/?tab=rituals",
+      "icons": []
+    },
+    {
+      "name": "Journal",
+      "short_name": "Journal",
+      "description": "Write in your journal",
+      "url": "/?tab=journal",
+      "icons": []
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
